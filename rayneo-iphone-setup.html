@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iPhone 12 Pro to RayNeo Air 4 Pro Setup</title>
+<style>
+  :root {
+    --lightning: #F59E0B;
+    --hdmi: #3B82F6;
+    --usbc: #10B981;
+    --power: #EF4444;
+    --ink: #1F2937;
+    --muted: #6B7280;
+    --card: #FFFFFF;
+    --bg: #F3F4F6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    padding: 20px 14px 40px;
+  }
+  .wrap { max-width: 460px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; text-align: center; }
+  .sub { text-align: center; color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+
+  .legend {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+    background: var(--card); border-radius: 14px; padding: 12px; margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .legend div { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
+  .sw { width: 26px; height: 8px; border-radius: 4px; flex-shrink: 0; }
+
+  .step {
+    background: var(--card); border-radius: 16px; padding: 14px 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+    display: flex; gap: 14px; align-items: center;
+    border-left: 6px solid var(--c);
+    position: relative;
+  }
+  .num {
+    width: 30px; height: 30px; border-radius: 50%; background: var(--c); color: #fff;
+    display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0;
+  }
+  .icon { font-size: 34px; flex-shrink: 0; width: 42px; text-align: center; }
+  .txt h2 { font-size: 16px; margin: 0 0 3px; }
+  .txt p { font-size: 13px; margin: 0; color: var(--muted); line-height: 1.4; }
+  .tag {
+    display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px;
+    margin-top: 6px; color: #fff; background: var(--c);
+  }
+  .tag.have { background: #6B7280; }
+
+  .link {
+    display: flex; align-items: center; gap: 12px; padding: 6px 0 6px 30px;
+  }
+  .cable { width: 8px; height: 52px; border-radius: 4px; background: var(--c); margin-left: 9px; }
+  .link span { font-size: 13px; font-weight: 600; color: var(--c); }
+
+  .power {
+    margin: 8px 0 0 0; padding: 8px 10px; border-radius: 10px;
+    background: #FEF2F2; border: 2px dashed var(--power);
+    font-size: 12.5px; color: #991B1B; font-weight: 600;
+    display: flex; align-items: center; gap: 8px;
+  }
+
+  .note {
+    margin-top: 22px; background: #FFFBEB; border: 1px solid #FCD34D; border-radius: 14px;
+    padding: 12px 14px; font-size: 13.5px; line-height: 1.5;
+  }
+  .note b { color: #92400E; }
+  .total {
+    margin-top: 14px; background: var(--card); border-radius: 14px; padding: 12px 14px;
+    font-size: 14px; box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .total table { width: 100%; border-collapse: collapse; }
+  .total td { padding: 4px 0; }
+  .total td:last-child { text-align: right; font-weight: 600; }
+  .total tr.sum td { border-top: 1px solid #E5E7EB; padding-top: 8px; font-weight: 800; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>iPhone 12 Pro to RayNeo Air 4 Pro</h1>
+  <p class="sub">How everything plugs together, top to bottom</p>
+
+  <div class="legend">
+    <div><span class="sw" style="background:var(--lightning)"></span>Lightning</div>
+    <div><span class="sw" style="background:var(--hdmi)"></span>HDMI</div>
+    <div><span class="sw" style="background:var(--usbc)"></span>USB-C video</div>
+    <div><span class="sw" style="background:var(--power)"></span>Power</div>
+  </div>
+
+  <!-- 1 iPhone -->
+  <div class="step" style="--c:var(--lightning)">
+    <div class="num">1</div>
+    <div class="icon">📱</div>
+    <div class="txt">
+      <h2>iPhone 12 Pro</h2>
+      <p>Video comes out of the Lightning port at the bottom.</p>
+      <span class="tag have">You have this</span>
+    </div>
+  </div>
+
+  <div class="link" style="--c:var(--lightning)">
+    <div class="cable"></div><span>Lightning plug (built into the Apple adapter)</span>
+  </div>
+
+  <!-- 2 Apple adapter -->
+  <div class="step" style="--c:var(--lightning)">
+    <div class="num">2</div>
+    <div class="icon">🔌</div>
+    <div class="txt">
+      <h2>Apple Lightning Digital AV Adapter</h2>
+      <p>Turns Lightning into HDMI. Has an HDMI socket and a Lightning charging socket.</p>
+      <span class="tag have">You have this (₱800)</span>
+      <div class="power">⚡ Plug your iPhone charger into its Lightning socket</div>
+    </div>
+  </div>
+
+  <div class="link" style="--c:var(--hdmi)">
+    <div class="cable"></div><span>HDMI socket on the Apple adapter</span>
+  </div>
+
+  <!-- 3 HDMI cable -->
+  <div class="step" style="--c:var(--hdmi)">
+    <div class="num">3</div>
+    <div class="icon">〰️</div>
+    <div class="txt">
+      <h2>Vention HDMI Cable (male to male)</h2>
+      <p>Joins the two HDMI sockets. Plug on both ends.</p>
+      <span class="tag">Buy: ₱109</span>
+    </div>
+  </div>
+
+  <div class="link" style="--c:var(--hdmi)">
+    <div class="cable"></div><span>HDMI socket on the Lemorele</span>
+  </div>
+
+  <!-- 4 Lemorele -->
+  <div class="step" style="--c:var(--usbc)">
+    <div class="num">4</div>
+    <div class="icon">🔄</div>
+    <div class="txt">
+      <h2>Lemorele LD48 (HDMI to USB-C)</h2>
+      <p>Turns HDMI into USB-C video for the glasses. Has 3 ports: HDMI in, USB-C power, USB-C out.</p>
+      <span class="tag">Buy: ₱864</span>
+      <div class="power">⚡ Plug a USB-C charger or power bank into its power port (⚡ side)</div>
+    </div>
+  </div>
+
+  <div class="link" style="--c:var(--usbc)">
+    <div class="cable"></div><span>RayNeo USB-C cable (came with the glasses)</span>
+  </div>
+
+  <!-- 5 Glasses -->
+  <div class="step" style="--c:var(--usbc)">
+    <div class="num">5</div>
+    <div class="icon">🕶️</div>
+    <div class="txt">
+      <h2>RayNeo Air 4 Pro</h2>
+      <p>Your iPhone screen shows up here.</p>
+      <span class="tag have">You have this</span>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>Plug-in order matters.</b> The Lemorele listing video warns that the three cables must be connected in a set order, or it will not work. Watch that video before your first test and follow its order. If you get no picture, unplug everything and retry in that order before returning it.
+  </div>
+
+  <div class="total">
+    <table>
+      <tr><td>Lemorele LD48</td><td>₱864</td></tr>
+      <tr><td>Vention HDMI cable</td><td>₱109</td></tr>
+      <tr class="sum"><td>Still to buy</td><td>₱973</td></tr>
+    </table>
+  </div>
+</div>
+</body>
+</html>
